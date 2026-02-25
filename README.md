@@ -14,7 +14,7 @@ WIP
 
 ## Commercial
 
-WIP
+* [ShipAI.today](https://shipai.today/) - NextJs-based AI SaaS Starter Kit / Boilerplate for auth, billing and orchestration
 
 ## License
 
