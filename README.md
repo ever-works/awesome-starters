@@ -16,6 +16,10 @@ WIP
 
 * [ShipAI.today](https://shipai.today/) - NextJs-based AI SaaS Starter Kit / Boilerplate for auth, billing and orchestration
 
+## ⭐ Star History
+
+[![Star History Chart](https://stats-github.ever.works/svg?repos=ever-works/awesome-starters&type=Date)](https://stats-github.ever.works/#ever-works/awesome-starters&Date)
+
 ## License
 
 Shield: [![CC BY-SA 4.0][cc-by-sa-shield]][cc-by-sa]
