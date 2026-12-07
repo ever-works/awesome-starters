@@ -7,12 +7,12 @@ A curated directory of starter kits and boilerplates for web apps and SaaS produ
 - [AI SaaS Starters (26)](#ai-saas-starters)
 - [ASP.NET Starters (2)](#aspnet-starters)
 - [Astro Starters (54)](#astro-starters)
-- [Laravel & PHP Starters (27)](#laravel--php-starters)
+- [Laravel & PHP Starters (25)](#laravel--php-starters)
 - [Mobile App Starters (22)](#mobile-app-starters)
 - [Next.js Starters (93)](#nextjs-starters)
 - [Node.js & API Starters (49)](#nodejs--api-starters)
-- [Python Starters (32)](#python-starters)
-- [React & Remix Starters (40)](#react--remix-starters)
+- [Python Starters (31)](#python-starters)
+- [React & Remix Starters (39)](#react--remix-starters)
 - [Ruby on Rails Starters (10)](#ruby-on-rails-starters)
 - [SvelteKit Starters (19)](#sveltekit-starters)
 - [Vue & Nuxt Starters (42)](#vue--nuxt-starters)
@@ -127,14 +127,12 @@ A curated directory of starter kits and boilerplates for web apps and SaaS produ
 - [Nana](https://saasstarterkit.app/) - Paid Laravel SaaS starter kit with Stripe subscriptions, invoices, a Tailwind CSS dashboard, tests, Docker, Kubernetes with Helm, and GitLab CI/CD. ([Read more](/details/nana.md)) `Paid` `SaaS` `Docker`
 - [Parthenon](https://github.com/getparthenon/parthenon) - Symfony SaaS boilerplate. ([Read more](/details/parthenon.md)) `Open Source` `SaaS` `Boilerplate`
 - [PHP SaaS](https://php-saas.com) - Starter kit for a SaaS idea written in PHP. ([Read more](/details/php-saas.md)) `Open Source` `SaaS` `Starter Kit`
-- [SaaS Boilerplate (miracuthbert)](https://github.com/miracuthbert/saas-boilerplate) - SaaS boilerplate built on Laravel, Bootstrap 4 and Vue.js, with user accounts, teams, roles and subscriptions organised by domain. ([Read more](/details/saas-boilerplate-miracuthbert.md)) `SaaS` `Boilerplate`
 - [SaaSykit](https://saasykit.com/) - Laravel SaaS starter kit with billing, authentication, an admin panel and multi-tenancy, handling both subscriptions and one-time products. ([Read more](/details/saasykit.md)) `Paid` `SaaS` `Multi-Tenant`
 - [Sage](https://github.com/roots/sage) - WordPress starter theme using Laravel Blade and modern tooling. ([Read more](/details/sage.md)) `Open Source` `Starter Kit`
 - [Superduper Filament Starter Kit](https://github.com/riodwanto/superduper-filament-starter-kit) - Laravel Filament starter with preinstalled plugins and an admin panel. ([Read more](/details/superduper-filament-starter-kit.md)) `Open Source` `Admin Dashboard`
 - [Symfony 7 ES CQRS Boilerplate](https://github.com/jorge07/symfony-7-es-cqrs-boilerplate) - Symfony 7 backend boilerplate with domain-driven design, event sourcing and CQRS. ([Read more](/details/symfony-7-es-cqrs-boilerplate.md)) `Open Source` `Boilerplate` `API`
 - [Tablar](https://docs.ebuz.xyz/laravel/tablar) - Laravel Blade starter kit based on the Tabler template and Vite. ([Read more](/details/tablar.md)) `Open Source` `Admin Dashboard`
 - [Tenancy for Laravel SaaS Boilerplate](https://tenancyforlaravel.com/saas-boilerplate/) - Paid Laravel application skeleton for multi-tenant SaaS products, built on the open-source Tenancy for Laravel package, with domain management, billing and Nova admin resources. ([Read more](/details/tenancy-for-laravel-saas-boilerplate.md)) `Paid` `Multi-Tenant` `SaaS`
-- [Underscores](https://underscores.me/) - Starter theme for WordPress from Automattic, generated with your own theme name on underscores.me. ([Read more](/details/underscores.md)) `Open Source` `Starter Kit`
 - [Velocity (Laravel)](https://pastaduck.gumroad.com/l/chbnv) - Laravel and React starter kit for SaaS applications, with Stripe billing, multi-tenant memberships and an installer. ([Read more](/details/velocity-laravel.md)) `SaaS` `Payments` `Multi-Tenant`
 - [Wave](https://devdojo.com/wave) - Open-source Laravel SaaS starter kit with subscriptions, an admin area, a blog and user profiles. ([Read more](/details/wave.md)) `Open Source` `SaaS` `Payments`
 - [WordPress Plugin Boilerplate](https://wppb.me/) - Object-oriented foundation for WordPress plugins, with a generator on wppb.me that fills in your plugin name and details. ([Read more](/details/wordpress-plugin-boilerplate.md)) `Open Source` `Boilerplate`
@@ -337,7 +335,6 @@ A curated directory of starter kits and boilerplates for web apps and SaaS produ
 - [fastapi-nano](https://github.com/rednafi/fastapi-nano) - Simple FastAPI template mirroring the blueprint structure of Flask apps. ([Read more](/details/fastapi-nano.md)) `Open Source` `API` `Starter Kit`
 - [Full Stack FastAPI Template](https://github.com/fastapi/full-stack-fastapi-template) - Official full-stack template with a FastAPI backend, React frontend, PostgreSQL and Docker Compose. ([Read more](/details/full-stack-fastapi-template.md)) `Open Source` `API` `Boilerplate`
 - [GeniePy](https://geniepy.com/) - Paid SaaS starter codebase in Python with user management through Clerk, Stripe subscriptions, a blog, several email providers and Tailwind CSS. ([Read more](/details/geniepy.md)) `Paid` `SaaS`
-- [Launchr](https://getlaunchr.com/) - Open-source SaaS starter template based on Django, with Stripe subscriptions, user accounts, a landing page and a Docker setup. ([Read more](/details/launchr.md)) `Open Source` `SaaS` `Docker`
 - [Minimal FastAPI Postgres Template](https://github.com/rafsaf/minimal-fastapi-postgres-template) - Minimal FastAPI and Postgres template rewritten from the official one. ([Read more](/details/minimal-fastapi-postgres-template.md)) `Open Source` `API` `Starter Kit`
 - [ReadyKit](https://readykit.dev) - Open-source Flask framework for SaaS products, with team workspaces, billing through Stripe or Chargebee, and sign-in using two-factor codes and passkeys. ([Read more](/details/readykit.md)) `Open Source` `SaaS` `Multi-Tenant`
 - [Rob's Awesome Python Template](https://github.com/tedivm/robs_awesome_python_template) - Python project template with options for FastAPI, SQLAlchemy, Celery, Docker and CI. ([Read more](/details/rob-s-awesome-python-template.md)) `Open Source` `Starter Kit` `Docker`
@@ -379,7 +376,6 @@ A curated directory of starter kits and boilerplates for web apps and SaaS produ
 - [Rocket](https://rocketapp.me/) - Paid SaaS boilerplate with a Node.js API, a React UI and MongoDB, including authentication, Stripe subscriptions, teams and Docker support. ([Read more](/details/rocket.md)) `Paid` `SaaS` `Docker`
 - [SaaS Boilerplate by Apptension](https://apptension.com/saas-boilerplate) - Open-source SaaS stack with a React frontend, Python backend and infrastructure code for AWS. ([Read more](/details/saas-boilerplate-by-apptension.md)) `Open Source` `SaaS` `Boilerplate`
 - [Saas UI](https://saas-ui.dev/) - Open-source React component system built on Chakra UI for SaaS interfaces, with paid starter kits and blocks on top. ([Read more](/details/saas-ui.md)) `Freemium` `Open Source` `Starter Kit`
-- [SaaSgear](https://github.com/JSLancerTeam/saasgear) - Open-source SaaS boilerplate with a React frontend and a Node.js GraphQL API, covering sign-in, teams, roles and Stripe subscriptions. ([Read more](/details/saasgear.md)) `Open Source` `SaaS` `GraphQL`
 - [SaasRock](https://saasrock.com/) - Paid B2B SaaS boilerplate for Remix and React Router with Prisma, shadcn/ui, and flat-rate, per-seat, usage-based and one-time pricing models. ([Read more](/details/saasrock.md)) `Paid` `SaaS` `Multi-Tenant`
 - [Saasyland](https://saasyland.com) - Open-source TanStack Start SaaS starter using Better Auth, Drizzle with Cloudflare D1 and payments. ([Read more](/details/saasyland.md)) `Open Source` `SaaS` `Cloudflare`
 - [Shadcn Admin](https://shadcn-admin.netlify.app/) - Admin dashboard UI built with shadcn/ui and Vite, with a responsive layout and several pages. ([Read more](/details/shadcn-admin.md)) `Open Source` `Admin Dashboard`
