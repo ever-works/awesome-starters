@@ -1,22 +1,21 @@
 # Awesome Starters
 
-A curated directory of starter kits and boilerplates for web apps and SaaS products: Next.js first, plus React, Vue, SvelteKit, Astro, Node.js, Python, Laravel, Rails and mobile, open source and paid.
-
-The longer working list of boilerplates and starter kits is on our [Notion](https://everco.notion.site/SaaS-Boilerplates-Starters-ffc28e0ef04f4d01a7850bcac83d264e).
+A curated directory of starter kits and boilerplates for web apps and SaaS products: Next.js first, plus React, Vue, SvelteKit, Astro, Node.js, Python, Laravel, Rails, ASP.NET and mobile, open source and paid.
 
 ## 📑 Table of Contents
 
 - [AI SaaS Starters (26)](#ai-saas-starters)
+- [ASP.NET Starters (2)](#aspnet-starters)
 - [Astro Starters (54)](#astro-starters)
-- [Laravel & PHP Starters (21)](#laravel--php-starters)
+- [Laravel & PHP Starters (27)](#laravel--php-starters)
 - [Mobile App Starters (22)](#mobile-app-starters)
-- [Next.js Starters (84)](#nextjs-starters)
-- [Node.js & API Starters (43)](#nodejs--api-starters)
-- [Python Starters (27)](#python-starters)
-- [React & Remix Starters (35)](#react--remix-starters)
+- [Next.js Starters (93)](#nextjs-starters)
+- [Node.js & API Starters (49)](#nodejs--api-starters)
+- [Python Starters (32)](#python-starters)
+- [React & Remix Starters (40)](#react--remix-starters)
 - [Ruby on Rails Starters (10)](#ruby-on-rails-starters)
 - [SvelteKit Starters (19)](#sveltekit-starters)
-- [Vue & Nuxt Starters (41)](#vue--nuxt-starters)
+- [Vue & Nuxt Starters (42)](#vue--nuxt-starters)
 
 
 ## AI SaaS Starters
@@ -47,6 +46,11 @@ The longer working list of boilerplates and starter kits is on our [Notion](http
 - [Velobase Harness](https://github.com/velobase/velobase-harness) - Open-source toolkit that helps an AI developer start charging for a prototype, covering metered billing, payments, affiliate tracking, abuse prevention and deployment. ([Read more](/details/velobase-harness.md)) `Open Source` `Payments` `AI-Powered`
 - [Vercel AI Chatbot](https://chatbot.ai-sdk.dev) - Open-source chatbot template from Vercel built with Next.js and the AI SDK, with chat history and authentication. ([Read more](/details/vercel-ai-chatbot.md)) `Open Source` `Chatbot` `AI-Powered`
 - [VideoFly Template](https://videofly.app) - Production-oriented SaaS template for AI video generation, built on Next.js. ([Read more](/details/videofly-template.md)) `Open Source` `AI-Powered` `SaaS`
+
+## ASP.NET Starters
+
+- [ABP Framework](https://abp.io/) - Open-source ASP.NET Core application framework with startup templates, modules, UI themes and tooling for layered or microservice solutions. ([Read more](/details/abp.md)) `Open Source` `Enterprise` `Microservices`
+- [ASP.NET Zero](https://aspnetzero.com/) - Paid application foundation for .NET teams, with full source code, multi-tenancy, authorisation, audit logs and an admin UI, sold under a one-time licence. ([Read more](/details/asp-net-zero.md)) `Paid` `Enterprise` `Multi-Tenant`
 
 ## Astro Starters
 
@@ -120,14 +124,20 @@ The longer working list of boilerplates and starter kits is on our [Notion](http
 - [Laravel Spark](https://spark.laravel.com/) - Laravel billing scaffolding for subscriptions, sold per project or for unlimited projects, with a year of updates included. ([Read more](/details/laravel-spark.md)) `Paid` `Payments`
 - [Laravel Starter](https://laravel.nasirkhn.com) - Laravel starter with an admin backend, roles and a basic blog. ([Read more](/details/laravel-starter.md)) `Open Source` `Starter Kit`
 - [Laravel Vue CRUD Starter](https://github.com/AnowarCST/laravel-vue-crud-starter) - Starter combining Laravel, Vue 3 and AdminLTE with CRUD examples. ([Read more](/details/laravel-vue-crud-starter.md)) `Open Source` `Admin Dashboard`
+- [Nana](https://saasstarterkit.app/) - Paid Laravel SaaS starter kit with Stripe subscriptions, invoices, a Tailwind CSS dashboard, tests, Docker, Kubernetes with Helm, and GitLab CI/CD. ([Read more](/details/nana.md)) `Paid` `SaaS` `Docker`
 - [Parthenon](https://github.com/getparthenon/parthenon) - Symfony SaaS boilerplate. ([Read more](/details/parthenon.md)) `Open Source` `SaaS` `Boilerplate`
 - [PHP SaaS](https://php-saas.com) - Starter kit for a SaaS idea written in PHP. ([Read more](/details/php-saas.md)) `Open Source` `SaaS` `Starter Kit`
+- [SaaS Boilerplate (miracuthbert)](https://github.com/miracuthbert/saas-boilerplate) - SaaS boilerplate built on Laravel, Bootstrap 4 and Vue.js, with user accounts, teams, roles and subscriptions organised by domain. ([Read more](/details/saas-boilerplate-miracuthbert.md)) `SaaS` `Boilerplate`
 - [SaaSykit](https://saasykit.com/) - Laravel SaaS starter kit with billing, authentication, an admin panel and multi-tenancy, handling both subscriptions and one-time products. ([Read more](/details/saasykit.md)) `Paid` `SaaS` `Multi-Tenant`
 - [Sage](https://github.com/roots/sage) - WordPress starter theme using Laravel Blade and modern tooling. ([Read more](/details/sage.md)) `Open Source` `Starter Kit`
 - [Superduper Filament Starter Kit](https://github.com/riodwanto/superduper-filament-starter-kit) - Laravel Filament starter with preinstalled plugins and an admin panel. ([Read more](/details/superduper-filament-starter-kit.md)) `Open Source` `Admin Dashboard`
 - [Symfony 7 ES CQRS Boilerplate](https://github.com/jorge07/symfony-7-es-cqrs-boilerplate) - Symfony 7 backend boilerplate with domain-driven design, event sourcing and CQRS. ([Read more](/details/symfony-7-es-cqrs-boilerplate.md)) `Open Source` `Boilerplate` `API`
 - [Tablar](https://docs.ebuz.xyz/laravel/tablar) - Laravel Blade starter kit based on the Tabler template and Vite. ([Read more](/details/tablar.md)) `Open Source` `Admin Dashboard`
+- [Tenancy for Laravel SaaS Boilerplate](https://tenancyforlaravel.com/saas-boilerplate/) - Paid Laravel application skeleton for multi-tenant SaaS products, built on the open-source Tenancy for Laravel package, with domain management, billing and Nova admin resources. ([Read more](/details/tenancy-for-laravel-saas-boilerplate.md)) `Paid` `Multi-Tenant` `SaaS`
+- [Underscores](https://underscores.me/) - Starter theme for WordPress from Automattic, generated with your own theme name on underscores.me. ([Read more](/details/underscores.md)) `Open Source` `Starter Kit`
+- [Velocity (Laravel)](https://pastaduck.gumroad.com/l/chbnv) - Laravel and React starter kit for SaaS applications, with Stripe billing, multi-tenant memberships and an installer. ([Read more](/details/velocity-laravel.md)) `SaaS` `Payments` `Multi-Tenant`
 - [Wave](https://devdojo.com/wave) - Open-source Laravel SaaS starter kit with subscriptions, an admin area, a blog and user profiles. ([Read more](/details/wave.md)) `Open Source` `SaaS` `Payments`
+- [WordPress Plugin Boilerplate](https://wppb.me/) - Object-oriented foundation for WordPress plugins, with a generator on wppb.me that fills in your plugin name and details. ([Read more](/details/wordpress-plugin-boilerplate.md)) `Open Source` `Boilerplate`
 
 ## Mobile App Starters
 
@@ -157,6 +167,7 @@ The longer working list of boilerplates and starter kits is on our [Notion](http
 ## Next.js Starters
 
 - [Auth0 B2B SaaS Starter Kit](https://saastart.app/) - Full-stack Next.js sample for B2B SaaS with organisations, roles and enterprise sign-in through Auth0. ([Read more](/details/auth0-b2b-saas-starter-kit.md)) `Open Source` `SaaS` `Authentication`
+- [Bedrock (mxstbr)](https://bedrock.mxstbr.com/) - Paid full-stack boilerplate built on Next.js and GraphQL, with user authentication, subscription payments, teams, invitations and transactional emails. ([Read more](/details/bedrock-mxstbr.md)) `Paid` `SaaS` `GraphQL`
 - [Better Auth Starter](https://github.com/zexahq/better-auth-starter) - Next.js boilerplate with authentication, an admin dashboard and user management. ([Read more](/details/better-auth-starter.md)) `Open Source` `Authentication` `Admin Dashboard`
 - [Better SaaS](https://better-saas-ten.vercel.app) - Full-stack SaaS application template built with Next.js. ([Read more](/details/better-saas.md)) `Open Source` `SaaS`
 - [ChadNext](https://chadnext.moinulmoin.com) - Quick-start Next.js template with App Router, internationalisation, authentication and shadcn/ui components. ([Read more](/details/chadnext.md)) `Open Source` `Starter Kit` `TypeScript`
@@ -171,6 +182,7 @@ The longer working list of boilerplates and starter kits is on our [Notion](http
 - [Extensive React Boilerplate](https://react-boilerplate-coral.vercel.app) - Next.js frontend boilerplate with authentication, internationalisation, forms and shadcn/ui, designed to pair with a NestJS API. ([Read more](/details/extensive-react-boilerplate.md)) `Open Source` `Boilerplate` `TypeScript`
 - [Fullstack Next.js Cloudflare](https://github.com/ifindev/fullstack-next-cloudflare) - Full-stack Next.js template that runs on Cloudflare Workers with a D1 database and R2 file storage. ([Read more](/details/fullstack-next-js-cloudflare.md)) `Open Source` `Cloudflare` `Starter Kit`
 - [GoCart](https://gocart-gs.vercel.app) - Open-source multi-vendor e-commerce template built with Next.js. ([Read more](/details/gocart.md)) `Open Source` `E-Commerce`
+- [Gravity](https://usegravity.app/) - Paid Node.js and Next.js SaaS boilerplate with sign-in, team accounts and Stripe billing already connected, plus project rules for AI coding agents. ([Read more](/details/gravity.md)) `Paid` `SaaS` `Payments`
 - [HagenKit](https://github.com/Codehagen/HagenKit) - Next.js boilerplate with authentication, database and payments for building a product quickly. ([Read more](/details/hagenkit.md)) `Open Source` `SaaS` `Payments`
 - [HeroUI Next.js App Template](https://nextui-app.vercel.app) - Next.js app directory template preconfigured with HeroUI and Tailwind CSS. ([Read more](/details/heroui-next-js-app-template.md)) `Open Source` `Starter Kit`
 - [Horizon UI Shadcn Next.js Boilerplate](https://github.com/horizon-ui/shadcn-nextjs-boilerplate) - Admin dashboard boilerplate with shadcn/ui that includes a ChatGPT-style interface. ([Read more](/details/horizon-ui-shadcn-next-js-boilerplate.md)) `Open Source` `Admin Dashboard` `AI-Powered`
@@ -184,6 +196,7 @@ The longer working list of boilerplates and starter kits is on our [Notion](http
 - [Mantine Next.js Pages Template](https://github.com/mantinedev/next-pages-template) - Mantine plus Next.js Pages Router template maintained by the Mantine team. ([Read more](/details/mantine-next-js-pages-template.md)) `Open Source` `Starter Kit`
 - [Materio MUI Next.js Admin Template](https://github.com/themeselection/materio-mui-nextjs-admin-template-free) - Free Next.js admin dashboard template using Material UI components. ([Read more](/details/materio-mui-next-js-admin-template.md)) `Open Source` `Admin Dashboard`
 - [Mkdirs](https://mkdirs.com) - Open-source template for building a directory website with Next.js and AI-assisted listing features. ([Read more](/details/mkdirs.md)) `Open Source` `Website` `AI-Powered`
+- [Modern MERN](https://modernmern.com/) - Paid SaaS boilerplate on the MERN stack with Next.js, TypeScript, Prisma and a serverless AWS backend, covering authentication, multi-tenancy and Stripe payments. ([Read more](/details/modern-mern.md)) `Paid` `SaaS` `Serverless`
 - [Modernize Next.js Free](https://github.com/adminmart/Modernize-Nextjs-Free) - Free Next.js admin dashboard template with Material UI. ([Read more](/details/modernize-next-js-free.md)) `Open Source` `Admin Dashboard`
 - [Multi-tenant Starter Template](https://stack-template.vercel.app) - Minimal Next.js starter showing multi-tenant organisation handling. ([Read more](/details/multi-tenant-starter-template.md)) `Open Source` `Multi-Tenant`
 - [Munchies](https://munchies.tinloof.com/) - Monorepo starter for B2C e-commerce apps with a Next.js storefront. ([Read more](/details/munchies.md)) `Open Source` `E-Commerce` `Monorepo`
@@ -195,6 +208,7 @@ The longer working list of boilerplates and starter kits is on our [Notion](http
 - [Next Supabase Stripe Starter](https://next-supabase-stripe-starter-demo-mnqz.vercel.app) - Starter for subscription apps that combines Supabase authentication with Stripe billing. ([Read more](/details/next-supabase-stripe-starter.md)) `Open Source` `SaaS` `Payments`
 - [next-forge](https://www.next-forge.com/) - Turborepo template from Vercel for production Next.js apps, split into a web app, docs, API and shared packages. ([Read more](/details/next-forge.md)) `Open Source` `Monorepo` `SaaS`
 - [next-wp](https://next-wp.com) - Headless WordPress site built on the Next.js App Router and React Server Components. ([Read more](/details/next-wp.md)) `Open Source` `Headless CMS`
+- [Next.js Admin Dashboard Template](https://vercel.com/templates/next.js/admin-dashboard-tailwind-postgres-react-nextjs) - Admin dashboard template from Vercel built on the Next.js App Router, with Auth.js sign-in, Postgres, Tailwind CSS and shadcn/ui. ([Read more](/details/next-js-admin-dashboard-template.md)) `Open Source` `Admin Dashboard` `TypeScript`
 - [Next.js Blog Theme](https://bejamas-nextjs-blog.netlify.app) - Blog theme built with Next.js and Tailwind CSS. ([Read more](/details/next-js-blog-theme.md)) `Open Source` `Blog`
 - [Next.js Boilerplate](https://nextjs-boilerplate.com) - Production-oriented Next.js starter with App Router, Tailwind CSS, strict TypeScript, tests and linting already configured. ([Read more](/details/next-js-boilerplate.md)) `Open Source` `Boilerplate` `TypeScript`
 - [Next.js Convex Clerk Stripe Boilerplate](https://github.com/kkcoms/nextjs-convex-clerk-stripe-boilerplate) - Boilerplate for web and mobile apps using Convex as the backend, Clerk for sign-in and Stripe for payments. ([Read more](/details/next-js-convex-clerk-stripe-boilerplate.md)) `Open Source` `SaaS` `Payments`
@@ -205,16 +219,21 @@ The longer working list of boilerplates and starter kits is on our [Notion](http
 - [Next.js SaaS Starter](https://next-saas-start.vercel.app) - Official Next.js template for a subscription product: marketing page, Stripe Checkout pricing, team and user management, and cookie-based sign-in. ([Read more](/details/next-js-saas-starter.md)) `Open Source` `SaaS` `Payments`
 - [Next.js Session Auth Template](https://next-lucia.vercel.app) - Next.js starter with Lucia authentication, Drizzle, tRPC, React Email, Tailwind CSS and shadcn/ui. ([Read more](/details/next-js-session-auth-template.md)) `Open Source` `Authentication` `Starter Kit`
 - [Next.js WordPress Starter](https://next-wordpress-starter.spacejelly.dev) - Starter that pulls WordPress content into a statically generated Next.js site. ([Read more](/details/next-js-wordpress-starter.md)) `Open Source` `Headless CMS`
+- [Nextacular](https://github.com/nextacular/nextacular) - Open-source starter kit for multi-tenant SaaS platforms built with Next.js, Tailwind CSS, Prisma and Stripe. ([Read more](/details/nextacular.md)) `Open Source` `SaaS` `Multi-Tenant`
 - [Nextarter Chakra](https://nextarter-chakra.sznm.dev/) - Template that initialises a Next.js app with Chakra UI, TypeScript and common tooling. ([Read more](/details/nextarter-chakra.md)) `Open Source` `Starter Kit` `TypeScript`
 - [Nextbase Starter](https://open-source-template.usenextbase.com) - Free boilerplate for Next.js apps on Supabase with authentication, a database schema and testing set up. ([Read more](/details/nextbase-starter.md)) `Open Source` `SaaS` `Supabase`
 - [NextFaster](https://next-faster.vercel.app) - E-commerce template built to show fast page loads with Next.js. ([Read more](/details/nextfaster.md)) `Open Source` `E-Commerce`
 - [NextH](https://github.com/wslyvh/nexth) - Next.js and Ethereum starter kit with wallet connection and sign-in with Ethereum. ([Read more](/details/nexth.md)) `Open Source` `Web3`
+- [Nextless.js](https://nextlessjs.com/) - Paid SaaS boilerplate that pairs a static Next.js frontend with a Serverless Framework backend on AWS, covering authentication, Stripe subscriptions, teams and dashboards. ([Read more](/details/nextless-js.md)) `Paid` `SaaS` `Serverless`
 - [Nextplate](https://zeon.studio/preview?project=nextplate) - Free Next.js starter template with Tailwind CSS and a set of ready pages. ([Read more](/details/nextplate.md)) `Open Source` `Website`
 - [Nexty.dev](https://nexty.dev/) - Paid Next.js SaaS boilerplate with authentication, Stripe payments, AI provider integrations, a CMS and internationalisation. One purchase includes two boilerplates. ([Read more](/details/nexty-dev.md)) `Paid` `SaaS` `AI-Powered`
 - [Once UI Next.js Starter](https://once-ui.com/) - Minimal Next.js setup that includes the Once UI design system and nothing else. ([Read more](/details/once-ui-next-js-starter.md)) `Open Source` `Starter Kit`
 - [Paddle Next.js Starter Kit](https://paddle-billing.vercel.app) - Starter kit from Paddle for building and deploying a Next.js SaaS app with Paddle subscription billing. ([Read more](/details/paddle-next-js-starter-kit.md)) `Open Source` `SaaS` `Payments`
+- [Payload](https://payloadcms.com/) - Open-source headless CMS and application framework that installs inside a Next.js app and gives it a TypeScript backend with an admin panel. ([Read more](/details/payload.md)) `Open Source` `Headless CMS` `TypeScript`
+- [Platforms Starter Kit](https://vercel.com/templates/next.js/platforms-starter-kit) - Next.js template from Vercel for multi-tenant apps where each tenant gets its own subdomain or custom domain. ([Read more](/details/platforms-starter-kit.md)) `Multi-Tenant` `Starter Kit`
 - [Precedent](https://precedent.dev) - Next.js starter with Tailwind CSS, authentication and analytics hooks for new projects. ([Read more](/details/precedent.md)) `Open Source` `Starter Kit`
 - [SaaS Boilerplate](https://react-saas.com/) - Next.js SaaS starter with multi-tenancy, roles, team management, authentication, internationalisation and a landing page. ([Read more](/details/saas-boilerplate.md)) `Open Source` `SaaS` `Multi-Tenant`
+- [Saas Starter Kit](https://www.saasstarterkit.com/) - Next.js SaaS template with shadcn/ui, Stripe subscriptions, magic-link and social sign-in, and organisations with invitations and roles. ([Read more](/details/saas-starter-kit.md)) `Freemium` `SaaS` `Payments`
 - [SaaSBold](https://saasbold.com/) - Paid Next.js SaaS boilerplate with a frontend and backend, third-party integrations and a pricing page. Plans are one-time payments with lifetime updates. ([Read more](/details/saasbold.md)) `Paid` `SaaS`
 - [Saasfly](https://show.saasfly.io) - Monorepo SaaS template scaffolded with a single command, covering auth, billing, an admin dashboard and a marketing site. ([Read more](/details/saasfly.md)) `Open Source` `SaaS` `Monorepo`
 - [Satus](https://satus.darkroom.engineering) - App Router starter for content-driven sites from Darkroom Engineering. ([Read more](/details/satus.md)) `Open Source` `Website`
@@ -244,11 +263,14 @@ The longer working list of boilerplates and starter kits is on our [Notion](http
 ## Node.js & API Starters
 
 - [ACK NestJS Boilerplate](https://github.com/andrechristikan/ack-nestjs-boilerplate) - NestJS boilerplate with JWT, OAuth sign-in, two-factor codes and role-based access. ([Read more](/details/ack-nestjs-boilerplate.md)) `Open Source` `API` `Authentication`
+- [AdminJS](https://adminjs.co/) - Open-source admin panel for Node.js apps that builds CRUD screens from your database models, with adapters for common ORMs and frameworks. ([Read more](/details/adminjs.md)) `Open Source` `Admin Dashboard` `TypeScript`
+- [Amplication](https://github.com/amplication/amplication) - Open-source platform that generates Node.js backend services with REST and GraphQL APIs, authentication and database access from a data model. ([Read more](/details/amplication.md)) `Open Source` `API` `GraphQL`
 - [Awesome NestJS Boilerplate](https://narhakobyan.github.io/awesome-nest-boilerplate) - NestJS boilerplate in TypeScript with Postgres and TypeORM. ([Read more](/details/awesome-nestjs-boilerplate.md)) `Open Source` `API` `Boilerplate`
 - [Base App NestJS](https://github.com/pezzetti/base-app-nestjs) - Base NestJS application organised around domain-driven design and SOLID principles. ([Read more](/details/base-app-nestjs.md)) `Open Source` `API` `Boilerplate`
 - [Better Hono](https://github.com/alwaysnomads/better-hono) - Small Hono starter that combines Better Auth and Drizzle ORM and deploys to Cloudflare Workers, running on Bun. ([Read more](/details/better-hono.md)) `Open Source` `API` `Authentication`
 - [Booking Microservices NestJS](https://github.com/meysamhadeli/booking-microservices-nestjs) - Practical microservices example in NestJS using CQRS and vertical slice architecture. ([Read more](/details/booking-microservices-nestjs.md)) `Open Source` `Microservices`
 - [Bunest](https://github.com/dung204/bunest) - NestJS starter template that runs on the Bun runtime. ([Read more](/details/bunest.md)) `Open Source` `API` `Starter Kit`
+- [Directus](https://directus.com/) - Backend platform that puts instant REST and GraphQL APIs, authentication and a no-code admin app on top of any SQL database, usable as a headless CMS. ([Read more](/details/directus.md)) `Freemium` `Headless CMS` `Self-Hosted`
 - [Ever API Starter Kit](https://github.com/ever-co/ever-api-starter-kit) - NestJS-based starter kit for API-first apps from the Ever team. ([Read more](/details/ever-api-starter-kit.md)) `Open Source` `API` `Starter Kit`
 - [Express Generator TypeScript](https://github.com/seanpmaxwell/express-generator-typescript) - Command-line tool that generates an Express and TypeScript project with linting and tests. ([Read more](/details/express-generator-typescript.md)) `Open Source` `API` `Starter Kit`
 - [Express GraphQL MongoDB Boilerplate](https://github.com/watscho/express-graphql-mongodb-boilerplate) - Boilerplate for GraphQL APIs with authentication from scratch on Express and MongoDB. ([Read more](/details/express-graphql-mongodb-boilerplate.md)) `Open Source` `GraphQL` `Authentication`
@@ -261,6 +283,7 @@ The longer working list of boilerplates and starter kits is on our [Notion](http
 - [Hackathon Starter](https://github.com/sahat/hackathon-starter) - Boilerplate for Node.js web apps with many sign-in providers and API examples. ([Read more](/details/hackathon-starter.md)) `Open Source` `Boilerplate` `Authentication`
 - [Hono OpenAPI Starter](https://github.com/w3cj/hono-open-api-starter) - Hono starter that produces JSON APIs with typed handlers and OpenAPI documentation. ([Read more](/details/hono-openapi-starter.md)) `Open Source` `API` `Starter Kit`
 - [Hono Starter](https://github.com/Joker666/hono-starter) - TypeScript API starter with Hono, Drizzle, MySQL and BullMQ job queues. ([Read more](/details/hono-starter.md)) `Open Source` `API` `Starter Kit`
+- [KeystoneJS](https://keystonejs.com/) - Open-source headless CMS and app framework for Node.js that generates a GraphQL API and an admin UI from your schema. ([Read more](/details/keystonejs.md)) `Open Source` `Headless CMS` `GraphQL`
 - [MERN Authentication](https://github.com/flaviuse/mern-authentication) - MERN-stack boilerplate with password reset, email verification and server sessions. ([Read more](/details/mern-authentication.md)) `Open Source` `Authentication` `Boilerplate`
 - [Nest REST Mongo Boilerplate](https://msanvarov.github.io/nest-rest-mongo-boilerplate/) - NestJS backend boilerplate with Mongoose and authentication. ([Read more](/details/nest-rest-mongo-boilerplate.md)) `Open Source` `API` `Authentication`
 - [Nest Turbo Starter](https://github.com/typv/nest-turbo-starter) - NestJS monorepo starter for scalable microservices using Turborepo. ([Read more](/details/nest-turbo-starter.md)) `Open Source` `Monorepo` `Microservices`
@@ -281,8 +304,10 @@ The longer working list of boilerplates and starter kits is on our [Notion](http
 - [Shopify Node Express MongoDB App](https://github.com/kinngh/shopify-node-express-mongodb-app) - Starter for an embedded Shopify app using Node, Express, React and Vite. ([Read more](/details/shopify-node-express-mongodb-app.md)) `Open Source` `E-Commerce` `Starter Kit`
 - [SquareBoat NestJS Boilerplate](https://squareboat.com/open-source/nestjs-boilerplate/) - Production-oriented NestJS boilerplate with common features pre-included. ([Read more](/details/squareboat-nestjs-boilerplate.md)) `Open Source` `API` `Boilerplate`
 - [Truthy](https://github.com/gobeam/truthy) - Open-source headless CMS API written with NestJS, with prebuilt modules such as users and roles. ([Read more](/details/truthy.md)) `Open Source` `API` `Headless CMS`
+- [Turbojet](https://www.turbojet.co/) - Paid SaaS code template built with Node.js and Express that renders on the server with Hotwire, with teams, Stripe subscriptions, an admin dashboard and user impersonation. ([Read more](/details/turbojet.md)) `Paid` `SaaS`
 - [Typeplate](https://fabrik.konfer.be/typeplate/apidoc) - REST API boilerplate with TypeScript, Express and TypeORM. ([Read more](/details/typeplate.md)) `Open Source` `API` `Boilerplate`
 - [TypeScript Backend Toolkit](https://tstoolkit.themuneebh.com) - Production-oriented Express framework with auto-generated OpenAPI docs and code generators. ([Read more](/details/typescript-backend-toolkit.md)) `Open Source` `API` `Boilerplate`
+- [Ultimate Backend](https://github.com/juicycleff/ultimate-backend) - Open-source proof of concept for a multi-tenant SaaS backend built as NestJS microservices, with CQRS, event sourcing, a GraphQL API and Stripe plans. ([Read more](/details/ultimate-backend.md)) `Open Source` `Microservices` `Multi-Tenant`
 - [Ultimate Nest](https://github.com/rubiin/ultimate-nest) - NestJS starter template that includes a blog clone as a sample project. ([Read more](/details/ultimate-nest.md)) `Open Source` `API` `Starter Kit`
 - [Vivify NestJS Boilerplate](https://github.com/Vivify-Ideas/nestjs-boilerplate) - NestJS boilerplate with authentication, TypeORM, configuration and Swagger. ([Read more](/details/vivify-nestjs-boilerplate.md)) `Open Source` `API` `Boilerplate`
 - [VN Dev NestJS Boilerplate](https://vndevteam.github.io/nestjs-boilerplate/) - NestJS boilerplate with TypeORM, Express or Fastify, Jest and i18n. ([Read more](/details/vn-dev-nestjs-boilerplate.md)) `Open Source` `API` `Boilerplate`
@@ -290,6 +315,7 @@ The longer working list of boilerplates and starter kits is on our [Notion](http
 ## Python Starters
 
 - [AI Template](https://github.com/yezz123/ai-template) - Boilerplate for SaaS apps with several tenants, built on FastAPI and the Authx authentication library. ([Read more](/details/ai-template.md)) `Open Source` `Multi-Tenant` `SaaS`
+- [Carrot Seed](https://www.cnc.io/en/seed/) - Paid SaaS kit that generates the source code of a Django and Wagtail product site, an Angular web app, NativeScript mobile apps and an Electron desktop app. ([Read more](/details/carrot-seed.md)) `Paid` `SaaS`
 - [Cookiecutter Django](https://cookiecutter-django.readthedocs.io) - Project generator for production-oriented Django sites with Docker, testing and deployment options. ([Read more](/details/cookiecutter-django.md)) `Open Source` `Boilerplate` `Starter Kit`
 - [Cookiecutter Django REST](http://agconti.github.io/cookiecutter-django-rest/) - Cookiecutter template for building well-structured REST APIs with Django. ([Read more](/details/cookiecutter-django-rest.md)) `Open Source` `API` `Starter Kit`
 - [Cookiecutter FastAPI](https://github.com/arthurhenrique/cookiecutter-fastapi) - Cookiecutter template for FastAPI projects, including machine learning setups. ([Read more](/details/cookiecutter-fastapi.md)) `Open Source` `API` `Starter Kit`
@@ -300,6 +326,7 @@ The longer working list of boilerplates and starter kits is on our [Notion](http
 - [Django React TypeScript](https://github.com/marcelovicentegc/django-react-typescript) - Non-opinionated Django 5 and React 18 boilerplate with developer tooling. ([Read more](/details/django-react-typescript.md)) `Open Source` `Boilerplate`
 - [DjangoBlaze](https://djangoblaze.com) - Django SaaS starter with authentication, subscriptions, teams, a REST API and per-plan usage limits. The site lists a one-time price of $49. ([Read more](/details/djangoblaze.md)) `Open Source` `SaaS` `Boilerplate`
 - [DjangoRocket](https://github.com/ernestofgonzalez/djangorocket) - Django SaaS boilerplate. ([Read more](/details/djangorocket.md)) `Open Source` `SaaS` `Boilerplate`
+- [djaodjin-saas](https://github.com/djaodjin/djaodjin-saas) - Open-source Django app with the logic for subscription businesses: billing profiles, a double-entry ledger and a flexible security framework. ([Read more](/details/djaodjin-saas.md)) `Open Source` `Payments` `SaaS`
 - [FastAPI Alembic SQLModel Async](https://github.com/vargasjona/fastapi-alembic-sqlmodel-async) - Project template using FastAPI, Pydantic 2, Alembic and async SQLModel. ([Read more](/details/fastapi-alembic-sqlmodel-async.md)) `Open Source` `API` `Boilerplate`
 - [FastAPI Genesis](https://github.com/Lolomgrofl/fastapi-genesis) - Generator for FastAPI project templates. ([Read more](/details/fastapi-genesis.md)) `Open Source` `API` `Starter Kit`
 - [FastAPI Production Template](https://github.com/zhanymkanov/fastapi_production_template) - FastAPI template with Docker and Postgres following a production-minded layout. ([Read more](/details/fastapi-production-template.md)) `Open Source` `API` `Docker`
@@ -309,10 +336,13 @@ The longer working list of boilerplates and starter kits is on our [Notion](http
 - [FastAPI Template (Clean Architecture)](https://jiayuxu0.github.io/FastAPI-Template/) - FastAPI backend template with a clean architecture layout. ([Read more](/details/fastapi-template-clean-architecture.md)) `Open Source` `API` `Boilerplate`
 - [fastapi-nano](https://github.com/rednafi/fastapi-nano) - Simple FastAPI template mirroring the blueprint structure of Flask apps. ([Read more](/details/fastapi-nano.md)) `Open Source` `API` `Starter Kit`
 - [Full Stack FastAPI Template](https://github.com/fastapi/full-stack-fastapi-template) - Official full-stack template with a FastAPI backend, React frontend, PostgreSQL and Docker Compose. ([Read more](/details/full-stack-fastapi-template.md)) `Open Source` `API` `Boilerplate`
+- [GeniePy](https://geniepy.com/) - Paid SaaS starter codebase in Python with user management through Clerk, Stripe subscriptions, a blog, several email providers and Tailwind CSS. ([Read more](/details/geniepy.md)) `Paid` `SaaS`
+- [Launchr](https://getlaunchr.com/) - Open-source SaaS starter template based on Django, with Stripe subscriptions, user accounts, a landing page and a Docker setup. ([Read more](/details/launchr.md)) `Open Source` `SaaS` `Docker`
 - [Minimal FastAPI Postgres Template](https://github.com/rafsaf/minimal-fastapi-postgres-template) - Minimal FastAPI and Postgres template rewritten from the official one. ([Read more](/details/minimal-fastapi-postgres-template.md)) `Open Source` `API` `Starter Kit`
 - [ReadyKit](https://readykit.dev) - Open-source Flask framework for SaaS products, with team workspaces, billing through Stripe or Chargebee, and sign-in using two-factor codes and passkeys. ([Read more](/details/readykit.md)) `Open Source` `SaaS` `Multi-Tenant`
 - [Rob's Awesome Python Template](https://github.com/tedivm/robs_awesome_python_template) - Python project template with options for FastAPI, SQLAlchemy, Celery, Docker and CI. ([Read more](/details/rob-s-awesome-python-template.md)) `Open Source` `Starter Kit` `Docker`
 - [SaaS Forge Boilerplate](https://github.com/saasforge/open-source-saas-boilerpate) - Free SaaS boilerplate using Python, PostgreSQL and React. ([Read more](/details/saas-forge-boilerplate.md)) `Open Source` `SaaS` `Boilerplate`
+- [SaaS Hammer](https://saashammer.com/) - Paid SaaS boilerplate that connects a Django backend to a Next.js frontend, with authentication, billing and Celery background jobs. ([Read more](/details/saas-hammer.md)) `Paid` `SaaS`
 - [SaaS Pegasus](https://www.saaspegasus.com/) - Django SaaS boilerplate with user management, teams, subscription billing and APIs. A free open-source edition and a paid one-time edition are offered. ([Read more](/details/saas-pegasus.md)) `Freemium` `SaaS` `Open Source`
 - [SaaS Pegasus Django Boilerplate](https://github.com/saaspegasus/django-boilerplate) - Open-source Django SaaS boilerplate from the SaaS Pegasus project. ([Read more](/details/saas-pegasus-django-boilerplate.md)) `Open Source` `SaaS` `Boilerplate`
 - [Wagtail Pipit](https://github.com/Frojd/Wagtail-Pipit) - Wagtail CMS boilerplate offering a modern developer workflow. ([Read more](/details/wagtail-pipit.md)) `Open Source` `Headless CMS` `Boilerplate`
@@ -342,9 +372,14 @@ The longer working list of boilerplates and starter kits is on our [Notion](http
 - [React Starter Kit](https://reactstarter.com) - React starter with Bun, TypeScript, Tailwind CSS, tRPC and Stripe, aimed at Cloudflare deployment. ([Read more](/details/react-starter-kit.md)) `Open Source` `Starter Kit` `SaaS`
 - [React Vite Shadcn UI](https://github.com/dan5py/react-vite-shadcn-ui) - React and Vite template with shadcn/ui configured. ([Read more](/details/react-vite-shadcn-ui.md)) `Open Source` `Starter Kit`
 - [React Vite Tailwind CSS Boilerplate](https://reactjs-vite-tailwindcss-boilerplate.vercel.app) - Boilerplate with Vite, React 18, TypeScript, Vitest and Testing Library. ([Read more](/details/react-vite-tailwind-css-boilerplate.md)) `Open Source` `Boilerplate` `TypeScript`
+- [React-admin](https://marmelab.com/react-admin/) - Open-source React framework from Marmelab for admin panels and B2B apps that run on top of REST or GraphQL APIs. ([Read more](/details/react-admin.md)) `Open Source` `Admin Dashboard` `TypeScript`
 - [Redux Templates](https://redux.js.org) - Official Redux templates for Vite and other tools. ([Read more](/details/redux-templates.md)) `Open Source` `Starter Kit`
+- [Refine](https://refine.dev/) - Open-source React framework for internal tools, admin panels and dashboards, with data provider adapters for many backends. ([Read more](/details/refine.md)) `Open Source` `Admin Dashboard` `TypeScript`
 - [Remix SaaS](https://github.com/dev-xo/remix-saas) - Lightweight Remix stack for SaaS apps with authentication, Stripe subscriptions and testing. ([Read more](/details/remix-saas.md)) `Open Source` `SaaS` `Payments`
+- [Rocket](https://rocketapp.me/) - Paid SaaS boilerplate with a Node.js API, a React UI and MongoDB, including authentication, Stripe subscriptions, teams and Docker support. ([Read more](/details/rocket.md)) `Paid` `SaaS` `Docker`
 - [SaaS Boilerplate by Apptension](https://apptension.com/saas-boilerplate) - Open-source SaaS stack with a React frontend, Python backend and infrastructure code for AWS. ([Read more](/details/saas-boilerplate-by-apptension.md)) `Open Source` `SaaS` `Boilerplate`
+- [Saas UI](https://saas-ui.dev/) - Open-source React component system built on Chakra UI for SaaS interfaces, with paid starter kits and blocks on top. ([Read more](/details/saas-ui.md)) `Freemium` `Open Source` `Starter Kit`
+- [SaaSgear](https://github.com/JSLancerTeam/saasgear) - Open-source SaaS boilerplate with a React frontend and a Node.js GraphQL API, covering sign-in, teams, roles and Stripe subscriptions. ([Read more](/details/saasgear.md)) `Open Source` `SaaS` `GraphQL`
 - [SaasRock](https://saasrock.com/) - Paid B2B SaaS boilerplate for Remix and React Router with Prisma, shadcn/ui, and flat-rate, per-seat, usage-based and one-time pricing models. ([Read more](/details/saasrock.md)) `Paid` `SaaS` `Multi-Tenant`
 - [Saasyland](https://saasyland.com) - Open-source TanStack Start SaaS starter using Better Auth, Drizzle with Cloudflare D1 and payments. ([Read more](/details/saasyland.md)) `Open Source` `SaaS` `Cloudflare`
 - [Shadcn Admin](https://shadcn-admin.netlify.app/) - Admin dashboard UI built with shadcn/ui and Vite, with a responsive layout and several pages. ([Read more](/details/shadcn-admin.md)) `Open Source` `Admin Dashboard`
@@ -400,6 +435,7 @@ The longer working list of boilerplates and starter kits is on our [Notion](http
 - [CoreUI Free Vue Admin Template](https://github.com/coreui/coreui-free-vue-admin-template) - Free Vue admin and dashboard template based on Bootstrap and CoreUI. ([Read more](/details/coreui-free-vue-admin-template.md)) `Open Source` `Admin Dashboard`
 - [Element Plus Nuxt Starter](https://github.com/element-plus/element-plus-nuxt-starter) - Starter example showing Element Plus used inside a Nuxt 3 project. ([Read more](/details/element-plus-nuxt-starter.md)) `Open Source` `Starter Kit`
 - [Laravel Nuxt](https://github.com/k2so-dev/laravel-nuxt) - Boilerplate pairing a Laravel API with a Nuxt frontend, tuned for API performance. ([Read more](/details/laravel-nuxt.md)) `Open Source` `Boilerplate` `API`
+- [Nodewood](https://nodewood.com/) - Paid JavaScript SaaS starter kit with a Node.js API and a Vue.js frontend, including user authentication, administration and subscription management. ([Read more](/details/nodewood.md)) `Paid` `SaaS`
 - [Nuxt 3 Tailwind Kit](https://nuxt3-tailwind-kit.vercel.app/) - Nuxt 3 starter kit with Tailwind CSS. ([Read more](/details/nuxt-3-tailwind-kit.md)) `Open Source` `Starter Kit`
 - [Nuxt 3 Vuetify 3 Starter](https://vuetify3nuxt3starter.behonbaker.com/) - Template to get a Nuxt 3 and Vuetify 3 project running quickly. ([Read more](/details/nuxt-3-vuetify-3-starter.md)) `Open Source` `Starter Kit`
 - [Nuxt Boilerplate](https://nuxt-boilerplate-main.vercel.app/) - Ready-to-use Nuxt 4 boilerplate with HTTPS, i18n and right-to-left support, Pinia and a dark mode. ([Read more](/details/nuxt-boilerplate.md)) `Open Source` `Boilerplate`
